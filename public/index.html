@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood & Activity Generator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <div id="emoji-container"></div>
+
+    <div class="container">
+      <select id="mood">
+        <option value="happy">Heureux</option>
+        <option value="tired">Fatigué</option>
+        <option value="stressed">Stressé</option>
+      </select>
+
+      <button id="getActivity">Surprise-moi !</button>
+      <p id="activity"></p>
+
+      <hr style="margin: 20px 0; border-color: #eee;">
+
+      <label>Personnalise tes activités !</label>
+      <input type="text" id="newActivity" placeholder="Nom de l'activité">
+
+      <label>Couleur de fond</label>
+      <input type="color" id="newColor" value="#FFD700">
+
+      <button id="addActivity">➕ Ajouter</button>
+
+      <hr style="margin: 20px 0; border-color: #eee;">
+
+      <button id="showList">Voir mes activités</button>
+
+
+      <ul id="activityList" style="display:none; margin-top: 15px; text-align: left; padding: 0; list-style: none;"></ul>
+
+
+      <div id="editForm" style="display:none; margin-top: 15px;">
+        <label>Modifier l'activité</label>
+        <input type="text" id="editActivity" placeholder="Nouveau nom">
+        <input type="color" id="editColor" value="#FFD700">
+        <input type="hidden" id="editIndex">
+        <button id="saveEdit">Sauvegarder</button>
+        <button id="cancelEdit" style="background:#aaa;">Annuler</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

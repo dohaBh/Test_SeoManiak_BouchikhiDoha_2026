@@ -1,0 +1,40 @@
+{
+  "happy": [
+    {
+      "activity": "Écris un poème 🎨",
+      "color": "#FFD700"
+    },
+    {
+      "activity": "Danse sur ta musique préférée 💃",
+      "color": "#FF69B4"
+    }
+  ],
+  "tired": [
+    {
+      "activity": "Écoute une musique relaxante",
+      "color": "#87ceeb"
+    },
+    {
+      "activity": "Fais une sieste 😴",
+      "color": "#B0E0E6"
+    },
+    {
+      "activity": "hey",
+      "color": "#e4ef65"
+    }
+  ],
+  "stressed": [
+    {
+      "activity": "Respire profondément 5 fois 😌",
+      "color": "#90EE90"
+    },
+    {
+      "activity": "Fais une petite promenade 🚶",
+      "color": "#98FB98"
+    },
+    {
+      "activity": "go to the GYM",
+      "color": "#ffb43f"
+    }
+  ]
+}

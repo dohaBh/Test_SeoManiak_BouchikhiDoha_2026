@@ -1,0 +1,131 @@
+/* Reset global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f4f6fb, #e0e7ff);
+  transition: background 0.6s ease;
+  position: relative;
+}
+
+/* Container principale */
+.container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  width: 360px;
+  max-width: 90%;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  z-index: 1;
+  position: relative;
+}
+
+/* Titre */
+h1 {
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+  color: #333;
+  line-height: 1.2;
+}
+
+/* Select */
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+select:focus {
+  border-color: #ff6b6b;
+}
+
+/* Boutons */
+button {
+  margin-top: 15px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ff6b6b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #ff4c4c;
+}
+
+/* Input ajout activité */
+input[type="text"], input[type="color"] {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus, input[type="color"]:focus {
+  border-color: #ff6b6b;
+}
+
+/* Paragraphe activité */
+#activity {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #444;
+  min-height: 24px;
+  opacity: 0;
+  animation: fadeIn 0.6s forwards;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); opacity: 1; }
+  100% { transform: translateY(-100vh); opacity: 0; }
+}
+
+/* Conteneur des emojis */
+#emoji-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0; /* derrière la carte */
+}
+
+/* Emoji individuel */
+.emoji {
+  position: absolute;
+  bottom: 0; /* départ = bas de l’écran */
+  font-size: 35px;
+  animation-name: floatUp;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
